@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Prevent iOS bounce scroll and body overflow */
+html, body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-overflow-scrolling: touch;
+  height: 100%;
+  width: 100%;
+  position: fixed;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Prevent text selection during game */
+.game-canvas {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollable modals on mobile */
+@media (max-height: 700px) {
+  .modal-scroll {
+    align-items: flex-start !important;
+    padding-top: 8px !important;
+  }
+}

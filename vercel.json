@@ -1,0 +1,11 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://amspurwuyhvpebiktnho.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable__VHinEhxHRp-b2NgmqEYCQ_l_dDw6hA",
+    "SUPABASE_SERVICE_ROLE_KEY": "sb_secret_5X2U4i2iwn-BUT-Bl5JtrA_r9rqT3OB",
+    "VITE_SUPABASE_URL": "https://amspurwuyhvpebiktnho.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable__VHinEhxHRp-b2NgmqEYCQ_l_dDw6hA",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback"
+  }
+}
